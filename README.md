@@ -1,6 +1,6 @@
 <!-- Encabezado -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F1A17,100:C2410C&height=190&section=header&text=Harrison%20Valencia&fontColor=FFF8F1&fontSize=46&fontAlignY=38&desc=Desarrollador%20full%20stack%20%C2%B7%20Backend%20%C2%B7%20Satander De Quilichao-Cauca%2C%20Colombia&descAlignY=60&descSize=16" alt="Harrison Valencia" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F1A17,100:C2410C&height=190&section=header&text=Harrison%20Valencia&fontColor=FFF8F1&fontSize=46&fontAlignY=38&desc=Desarrollador%20full%20stack%20%C2%B7%20Backend%20%C2%B7%20Satander-De-Quilichao-Cauca%2C%20Colombia&descAlignY=60&descSize=16" alt="Harrison Valencia" />
 </p>
 
 <p align="center">
